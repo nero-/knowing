@@ -1,0 +1,331 @@
+[
+  {
+    "file": "references/api_sources/academic/arxiv.md",
+    "url": "https://export.arxiv.org/api/query",
+    "alive": true,
+    "status": 400,
+    "ms": 171.5
+  },
+  {
+    "file": "references/api_sources/academic/crossref.md",
+    "url": "https://api.crossref.org",
+    "alive": true,
+    "status": 200,
+    "ms": 296.5
+  },
+  {
+    "file": "references/api_sources/academic/openalex.md",
+    "url": "https://api.openalex.org",
+    "alive": true,
+    "status": 200,
+    "ms": 35.7
+  },
+  {
+    "file": "references/api_sources/academic/semantic_scholar.md",
+    "url": "https://api.semanticscholar.org/graph/v1",
+    "alive": true,
+    "status": 200,
+    "ms": 143.0
+  },
+  {
+    "file": "references/api_sources/code/github.md",
+    "url": "https://api.github.com",
+    "alive": true,
+    "status": 200,
+    "ms": 49.9
+  },
+  {
+    "file": "references/api_sources/code/npm.md",
+    "url": "https://registry.npmjs.org/",
+    "alive": true,
+    "status": 200,
+    "ms": 40.2
+  },
+  {
+    "file": "references/api_sources/code/pypi.md",
+    "url": "https://pypi.org/pypi/",
+    "alive": true,
+    "status": 200,
+    "ms": 151.7
+  },
+  {
+    "file": "references/api_sources/code/stackexchange.md",
+    "url": "https://api.stackexchange.com/2.3/",
+    "alive": true,
+    "status": 400,
+    "ms": 100.7
+  },
+  {
+    "file": "references/api_sources/companies/companies_house.md",
+    "url": "https://api.company-information.service.gov.uk/",
+    "alive": true,
+    "status": 401,
+    "ms": 521.3
+  },
+  {
+    "file": "references/api_sources/companies/crunchbase.md",
+    "url": "https://api.crunchbase.com/api/v4/",
+    "alive": true,
+    "status": 401,
+    "ms": 14.6
+  },
+  {
+    "file": "references/api_sources/companies/opencorporates.md",
+    "url": "https://api.opencorporates.com/v0.4/",
+    "alive": true,
+    "status": 200,
+    "ms": 473.7
+  },
+  {
+    "file": "references/api_sources/crypto/coingecko.md",
+    "url": "https://api.coingecko.com/api/v3/",
+    "alive": false,
+    "status": 404,
+    "ms": 119.7
+  },
+  {
+    "file": "references/api_sources/crypto/defillama.md",
+    "url": "https://api.llama.fi",
+    "alive": false,
+    "status": 404,
+    "ms": 775.1
+  },
+  {
+    "file": "references/api_sources/crypto/dune.md",
+    "url": "https://api.dune.com/api/v1/",
+    "alive": false,
+    "status": 404,
+    "ms": 368.8
+  },
+  {
+    "file": "references/api_sources/crypto/etherscan.md",
+    "url": "https://api.etherscan.io/api",
+    "alive": true,
+    "status": 200,
+    "ms": 266.3
+  },
+  {
+    "file": "references/api_sources/domain_specific/clinicaltrials.md",
+    "url": "https://clinicaltrials.gov/api/v2/",
+    "alive": false,
+    "status": 404,
+    "ms": 125.2
+  },
+  {
+    "file": "references/api_sources/domain_specific/ema.md",
+    "url": null,
+    "alive": null,
+    "status": "NO_ENDPOINT_IN_FILE",
+    "ms": 0
+  },
+  {
+    "file": "references/api_sources/domain_specific/nasa.md",
+    "url": "https://api.nasa.gov/",
+    "alive": true,
+    "status": 200,
+    "ms": 56.6
+  },
+  {
+    "file": "references/api_sources/domain_specific/openweather.md",
+    "url": "https://api.openweathermap.org/data/",
+    "alive": true,
+    "status": 401,
+    "ms": 36.9
+  },
+  {
+    "file": "references/api_sources/domain_specific/pubmed.md",
+    "url": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/",
+    "alive": true,
+    "status": 400,
+    "ms": 229.9
+  },
+  {
+    "file": "references/api_sources/financial/alpha_vantage.md",
+    "url": "https://www.alphavantage.co/query",
+    "alive": true,
+    "status": 200,
+    "ms": 104.2
+  },
+  {
+    "file": "references/api_sources/financial/fred.md",
+    "url": "https://api.stlouisfed.org/fred/",
+    "alive": false,
+    "status": 404,
+    "ms": 231.2
+  },
+  {
+    "file": "references/api_sources/financial/oecd.md",
+    "url": "https://sdmx.oecd.org/public/rest/",
+    "alive": false,
+    "status": 404,
+    "ms": 567.9
+  },
+  {
+    "file": "references/api_sources/financial/sec_edgar.md",
+    "url": "https://data.sec.gov/",
+    "alive": true,
+    "status": 403,
+    "ms": 156.4
+  },
+  {
+    "file": "references/api_sources/financial/world_bank.md",
+    "url": "https://api.worldbank.org/v2/",
+    "alive": false,
+    "status": 404,
+    "ms": 167.6
+  },
+  {
+    "file": "references/api_sources/grants/cordis.md",
+    "url": null,
+    "alive": null,
+    "status": "NO_ENDPOINT_IN_FILE",
+    "ms": 0
+  },
+  {
+    "file": "references/api_sources/grants/grants_gov.md",
+    "url": "https://api.grants.gov/v1/api/",
+    "alive": true,
+    "status": 403,
+    "ms": 207.4
+  },
+  {
+    "file": "references/api_sources/grants/nih_reporter.md",
+    "url": "https://api.reporter.nih.gov/v2/",
+    "alive": false,
+    "status": 404,
+    "ms": 348.1
+  },
+  {
+    "file": "references/api_sources/grants/nsf_awards.md",
+    "url": "https://api.nsf.gov/services/v1/",
+    "alive": false,
+    "status": 404,
+    "ms": 304.0
+  },
+  {
+    "file": "references/api_sources/news/currents.md",
+    "url": "https://api.currentsapi.services/v1/",
+    "alive": false,
+    "status": 404,
+    "ms": 267.6
+  },
+  {
+    "file": "references/api_sources/news/gdelt.md",
+    "url": "https://api.gdeltproject.org/api/v2/",
+    "alive": false,
+    "status": "TIMEOUT",
+    "ms": 0.0
+  },
+  {
+    "file": "references/api_sources/news/newsapi.md",
+    "url": "https://newsapi.org/v2/",
+    "alive": false,
+    "status": 404,
+    "ms": 138.7
+  },
+  {
+    "file": "references/api_sources/patents/epo_lod.md",
+    "url": "https://data.epo.org/linked-data/query",
+    "alive": false,
+    "status": 502,
+    "ms": 913.2
+  },
+  {
+    "file": "references/api_sources/patents/epo_ops.md",
+    "url": "https://ops.epo.org/3.2/rest-services/",
+    "alive": true,
+    "status": 403,
+    "ms": 452.4
+  },
+  {
+    "file": "references/api_sources/patents/uspto_odp.md",
+    "url": "https://api.uspto.gov/api/v1/",
+    "alive": true,
+    "status": 403,
+    "ms": 199.6
+  },
+  {
+    "file": "references/api_sources/patents/wipo.md",
+    "url": null,
+    "alive": null,
+    "status": "NO_ENDPOINT_IN_FILE",
+    "ms": 0
+  },
+  {
+    "file": "references/api_sources/search/brave_search.md",
+    "url": "https://api.search.brave.com/res/v1/",
+    "alive": true,
+    "status": 422,
+    "ms": 37.9
+  },
+  {
+    "file": "references/api_sources/search/exa.md",
+    "url": "https://api.exa.ai",
+    "alive": false,
+    "status": 404,
+    "ms": 40.5
+  },
+  {
+    "file": "references/api_sources/search/serpapi.md",
+    "url": "https://serpapi.com/search.json",
+    "alive": true,
+    "status": 401,
+    "ms": 113.6
+  },
+  {
+    "file": "references/api_sources/search/tavily.md",
+    "url": "https://api.tavily.com",
+    "alive": true,
+    "status": 200,
+    "ms": 129.6
+  },
+  {
+    "file": "references/api_sources/search/you_com.md",
+    "url": "https://api.ydc-index.io",
+    "alive": true,
+    "status": 403,
+    "ms": 180.2
+  },
+  {
+    "file": "references/api_sources/social/hn_algolia.md",
+    "url": "https://hn.algolia.com/api/v1/",
+    "alive": false,
+    "status": 404,
+    "ms": 100.3
+  },
+  {
+    "file": "references/api_sources/social/lemmy.md",
+    "url": null,
+    "alive": null,
+    "status": "NO_ENDPOINT_IN_FILE",
+    "ms": 0
+  },
+  {
+    "file": "references/api_sources/social/reddit.md",
+    "url": "https://www.reddit.com/",
+    "alive": true,
+    "status": 403,
+    "ms": 33.3
+  },
+  {
+    "file": "references/api_sources/stats/census_us.md",
+    "url": "https://api.census.gov/data/",
+    "alive": true,
+    "status": 200,
+    "ms": 268.6
+  },
+  {
+    "file": "references/api_sources/stats/eurostat.md",
+    "url": "https://ec.europa.eu/eurostat/api/dissemination/",
+    "alive": false,
+    "status": 404,
+    "ms": 473.1
+  },
+  {
+    "file": "references/api_sources/stats/un_data.md",
+    "url": "https://data.un.org/ws/rest/",
+    "alive": false,
+    "status": 404,
+    "ms": 1143.3
+  }
+]
